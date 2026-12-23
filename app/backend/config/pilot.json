@@ -1,0 +1,8 @@
+{
+ "port": 8789,
+ "env": "pilot",
+ "enabled": false,
+ "lockReason": "REAL CHILD PILOT: NOT CLEARED \u2014 requires governance clearance record",
+ "allowedOrigins": [],
+ "familyTimezone": "Europe/Stockholm"
+}

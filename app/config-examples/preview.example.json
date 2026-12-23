@@ -1,0 +1,52 @@
+{
+ "mode": "production",
+ "application": "cyberkidz",
+ "public": {
+  "host": "cyberkidz-preview.example.org",
+  "https_port": 443
+ },
+ "listen": {
+  "host": "0.0.0.0",
+  "port": 443,
+  "http_redirect_port": 80,
+  "limit_concurrency": 200
+ },
+ "tls": {
+  "cert_file": "/etc/cyberkidz-preview/tls/fullchain.pem",
+  "key_file": "/etc/cyberkidz-preview/tls/privkey.pem"
+ },
+ "paths": {
+  "state_dir": "/var/lib/cyberkidz-preview/gateway",
+  "log_dir": "/var/log/cyberkidz-preview",
+  "site_dir": "/opt/cyberkidz-preview/site",
+  "apps_dir": "/opt/cyberkidz-preview/app"
+ },
+ "recipients_file": "/etc/cyberkidz-preview/recipients.json",
+ "sessions": {
+  "absolute_hours": 336,
+  "idle_hours": 72
+ },
+ "invitations": {
+  "default_days": 30,
+  "default_max_activations": 6
+ },
+ "contact": {
+  "email": null
+ },
+ "services": {
+  "users": {
+   "gateway": "ckpgw",
+   "app": "ckpapp"
+  },
+  "state_root": "/var/lib/cyberkidz-preview",
+  "run_dir": "/run/cyberkidz-preview",
+  "node": "/usr/bin/node",
+  "cyberkidz_backend_source": "/opt/cyberkidz-preview/app/cyberkidz/backend",
+  "cyberkidz_runtime": "/var/lib/cyberkidz-preview/backend",
+  "cyberkidz_bind_localhost": "/opt/cyberkidz-preview/app/cyberkidz/bind_localhost.js"
+ },
+ "cyberkidz": {
+  "client_file": "cyberkidz/cyberkidz-v24-slc-s5n.hosted.html",
+  "backend": "127.0.0.1:8788"
+ }
+}

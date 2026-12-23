@@ -1,0 +1,739 @@
+{
+ "package": "CYBERKIDZ_STANDALONE_PREVIEW_1.0.0-rc3-neutral",
+ "version": "1.0.0-rc3-neutral",
+ "kind": "cyberkidz",
+ "date": "2026-11-24",
+ "files": [
+  {
+   "path": "START_HERE.md",
+   "bytes": 1165,
+   "sha256": "c9d7fefe7a3cbdb119d51ffea3c1f0bbeafe41f8f3e0bd4dfc7cbdfa20d048c9"
+  },
+  {
+   "path": "STATUS.json",
+   "bytes": 748,
+   "sha256": "2a6c6b8c77a6998bb805f4187606e1d1cd2daa96ad2506dc24f341c0e8de0ec5"
+  },
+  {
+   "path": "app/cyberkidz/S3_BUILD_RECORD.json",
+   "bytes": 2969,
+   "sha256": "d555ba04286058cfa1f5f77496bb5f213a394dafb7fd18d7929a6c6d6a30b628"
+  },
+  {
+   "path": "app/cyberkidz/S4_BUILD_RECORD.json",
+   "bytes": 2163,
+   "sha256": "730a99cca3af7326adc71a5585e0c5861f87d4feabc65df507c3518f7558b678"
+  },
+  {
+   "path": "app/cyberkidz/S5N_BUILD_RECORD.json",
+   "bytes": 9728,
+   "sha256": "d7ff9adf1b97b25b91d3abf670a87b5b332969dc8be611f489b49fb40704f21a"
+  },
+  {
+   "path": "app/cyberkidz/S5_BUILD_RECORD.json",
+   "bytes": 6426,
+   "sha256": "e636247eec389ede323d58ac02fc8dfd597b0584076002bb620cae094faaeb92"
+  },
+  {
+   "path": "app/cyberkidz/backend/FINAL_TEST_MANIFEST.json",
+   "bytes": 7967,
+   "sha256": "6c5b83430974f385e273e972e953eb03e016ac6d46bb5d887b924f517908933d"
+  },
+  {
+   "path": "app/cyberkidz/backend/README.md",
+   "bytes": 2124,
+   "sha256": "dfb3edd8c4acd78cce03ee1ddaa6dec8ad3fe374c32d71203090c0433c433a14"
+  },
+  {
+   "path": "app/cyberkidz/backend/automation/browser_security.spec.js",
+   "bytes": 7886,
+   "sha256": "f1dfafdb913e99b8f312689b31169990221c8765eb9f2f08533155d5c4d126cf"
+  },
+  {
+   "path": "app/cyberkidz/backend/automation/csp_strict.spec.js",
+   "bytes": 9238,
+   "sha256": "c048623344fe74dbc7bc07317de3e66f0a36734fed643e33915d0d5346db963b"
+  },
+  {
+   "path": "app/cyberkidz/backend/automation/journey.spec.js",
+   "bytes": 1918,
+   "sha256": "58463770476a15d1c74eabef0d87f0d7ce825eb320e81064bfcfd2e13627c904"
+  },
+  {
+   "path": "app/cyberkidz/backend/automation/ui_truth.spec.js",
+   "bytes": 5133,
+   "sha256": "8f198eb1a9183ca23376f89b2f95093e8122b1240202664d6abf19ae2c6d864b"
+  },
+  {
+   "path": "app/cyberkidz/backend/config/dev.json",
+   "bytes": 159,
+   "sha256": "073a77651062d82d36168aa97fdad4c2384f7aac23e636f7fb8b70add2d6d335"
+  },
+  {
+   "path": "app/cyberkidz/backend/config/flags.json",
+   "bytes": 47,
+   "sha256": "6c813469ade8a811de40f125acca6636b5b3969f01921907066c52af006c1b9f"
+  },
+  {
+   "path": "app/cyberkidz/backend/config/pilot.json",
+   "bytes": 207,
+   "sha256": "dfb5d019d68cf72adf1aa49dac5bfb03617920cfafdb754670c7d171e287efa8"
+  },
+  {
+   "path": "app/cyberkidz/backend/config/production.json",
+   "bytes": 228,
+   "sha256": "115492a6c6a0b774a1a1b8e38f80ab6b64cd12e7e727dd99843f4c074500c4b6"
+  },
+  {
+   "path": "app/cyberkidz/backend/config/staging.json",
+   "bytes": 235,
+   "sha256": "66a4a94d6607aa746f60ff719d1351c9353f8ca55ddd293c8faf3b4766322df1"
+  },
+  {
+   "path": "app/cyberkidz/backend/run_final_gate.sh",
+   "bytes": 13601,
+   "sha256": "3c5c45fa35dd53ce551ed5830db13ca43d06f2acf0a50b8ef218d9bddf6a6c1a"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/backup.sh",
+   "bytes": 535,
+   "sha256": "969d718d610a55a70647ce18ce564e0a8684a38cb8322b5a9ebebb5e4878a08e"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/build_client.sh",
+   "bytes": 1553,
+   "sha256": "ae456f766a98311b2354a2ee5964a5a0458a70809560e273a907cbabb87313c8"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/closure.js",
+   "bytes": 8093,
+   "sha256": "060d705e9c74c7ab2bfc2f048376d60ad48df20a9254830ef60c6dc478ba8a54"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/deploy.sh",
+   "bytes": 602,
+   "sha256": "65a28fffd04d05ca27d266d62c373b547b147c91eeb46d54db2888c3f1729102"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/gate_run.js",
+   "bytes": 10491,
+   "sha256": "4f8737ec577ed482a7e38ef2be661558e64090b54a17aeafaed118c21fc57cf7"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/migrate_v3_to_v4.js",
+   "bytes": 2918,
+   "sha256": "4b48289b0f23a05827227bcb10b0cf89f20231a266741781da028d846fc8f478"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/recertify_live_ai.js",
+   "bytes": 999,
+   "sha256": "0a53750332edf8a0e3a649943d13fe5306fe92d3d0c63187346a71c325edb7ad"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/restore.sh",
+   "bytes": 1560,
+   "sha256": "a3c48ca4d6b5e18e79e8f25b9434fe1025c03331ce76f688ad65bd68196212a9"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/rollback.sh",
+   "bytes": 250,
+   "sha256": "8d772a73cde946a772ab6a02d4da8736e27fe45abd6b49335b672ce3bd0a1e9f"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/verify_ledger.js",
+   "bytes": 845,
+   "sha256": "1e0cd335ce0117989a479e0806e371a015ee675aa9530dc4c59eeae1808aec5f"
+  },
+  {
+   "path": "app/cyberkidz/backend/scripts/writer_lock.js",
+   "bytes": 14782,
+   "sha256": "268c055498fcc4a58dac882ee1961e550cb3b8d643db9cf88258d4fbb50c3531"
+  },
+  {
+   "path": "app/cyberkidz/backend/secrets/README.md",
+   "bytes": 442,
+   "sha256": "ff74a74d9af2d167a3340a828f3534a483c1ed67670bbfacdaa1a5e116f38ec3"
+  },
+  {
+   "path": "app/cyberkidz/backend/server.js",
+   "bytes": 52054,
+   "sha256": "c2630be285193cec3c862182be1b5776f3fc30932bd8d0b9d1dc4fe42526be71"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/authmatrix.js",
+   "bytes": 5573,
+   "sha256": "ea686d7d78f23504b9cf960271e07b8c646947fb4558ab2a134ccb6cac5fe169"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/backup_integrity.js",
+   "bytes": 5032,
+   "sha256": "44a4025a3b39d9e4163fb563cc0d5a895f5844d9e3d1773814741c0d85a9c1d8"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/closure_specs.js",
+   "bytes": 5852,
+   "sha256": "a203b607061d8be20ee51f5d0f3b24a04ac4823736e18810075f75459144242c"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/concurrency.js",
+   "bytes": 4324,
+   "sha256": "a2aa44f2b9ff557a446937245a7ff0d6af2d6bbfd40b5a531b6e5660f14924fd"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/cors_failclosed.js",
+   "bytes": 1196,
+   "sha256": "fd7c83576db5b80c2555c3d9d7ab96f0aec10992f63bb94d8f4609dc8b7a7bb2"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/crossfamily.js",
+   "bytes": 6003,
+   "sha256": "c074b6ae74a0f3dd8a2f9e07a8e9ebdf671494223c11f99930175400fa7ec4e7"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/curfew_clock.js",
+   "bytes": 5581,
+   "sha256": "6d368ca7cdb4e34d97c5550481a45ac0b1a43cbe4a13d5b24c4740fa65cb485e"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/destruction.js",
+   "bytes": 4625,
+   "sha256": "ca744bc17e0b34f0e90cb581126df8e4930e64985687341c736a159f8f0c8d64"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/dr_chaos.js",
+   "bytes": 2557,
+   "sha256": "abf898d4ced5a8201d93bfa20ff5e5233a15d54dc59b9426387701809e978825"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/dr_verify.js",
+   "bytes": 1970,
+   "sha256": "12ed4fb8e121ec7c8e384c90ee401d2894cd15d0d290fd385bb66f4cfa8b1693"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/falsegreen.js",
+   "bytes": 6877,
+   "sha256": "8484ab08679a102155036f2623a2197c730cbd764fa3422802ceb45a0ebfed72"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/family_isolation.js",
+   "bytes": 15879,
+   "sha256": "1847920e2d836c20284e3fa5403452ed6580cdcd0ce5c56353bcc71bf139516c"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/fortress_a.js",
+   "bytes": 6766,
+   "sha256": "690ed436d618383671ce5b6b3716980377728a735401368d1c26ed434c16abd4"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/gate_binding.js",
+   "bytes": 5708,
+   "sha256": "07efe73ebf80a3c07e1b1ee26243cff2abd590a683e9066afa4da4c6e345a4ee"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/hardening.js",
+   "bytes": 3399,
+   "sha256": "ebdcf2624ffe7eb79fd248eb092fade3c4ebffcdcd5569c1a5d43c3f2dcffba8"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/health_exposure.js",
+   "bytes": 2218,
+   "sha256": "45a0547f05cf3e97fd10c1b7110b25510194f6e56f305e2784a403c789634c65"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/integration.js",
+   "bytes": 7176,
+   "sha256": "03dc72022ae1b36057dfbbc2b760530da7038a3a5826b6f1f5d3fc4d5d8f8e00"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/integration_v2.js",
+   "bytes": 2954,
+   "sha256": "6634cdb18503fe8fbef8fa630f400e7ae3bd7d7c1bc0a1dce61055a94b5afb3c"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/ledger_scale.js",
+   "bytes": 4163,
+   "sha256": "8d42d4062a48d5c89202fb60785c7fc6c65244b43c217a453ce0aca8a575dd21"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/licence_authority.js",
+   "bytes": 10651,
+   "sha256": "a0c9f420d53029ab574c051b70156d4479fd3570697eb8ddae46dcbd86ed9717"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/missions.js",
+   "bytes": 6683,
+   "sha256": "345b15e63db298eb3d2aabc14ccad7c9a468fffade17bb19be2c737eff5f2503"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/pin_kdf.js",
+   "bytes": 11278,
+   "sha256": "c4976a54c20887d2f56212d632a6b7a1ad15790a0105ab7289c83794ce79eee9"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/privacy_ops.js",
+   "bytes": 2080,
+   "sha256": "c2daaf73ebc18bb3c09a862b7056533f1b325e41db16eda65ae59bf337d346d4"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/property_torture.js",
+   "bytes": 8971,
+   "sha256": "9d6b9179b5983b9552731584f477839d78bdc32dbe8d26424b49af654994e7e2"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/protocol_hardening.js",
+   "bytes": 9590,
+   "sha256": "799aba0b5df8dc9a4d7563cee93e198c576e2b5f351e741981ebeb3bd17152cf"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/restart_integrity.js",
+   "bytes": 2351,
+   "sha256": "fa550f0560831792586b98dba0b0bb2c275ec2b1c05b75bf9354ffda1aa60d3b"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/soak.js",
+   "bytes": 7341,
+   "sha256": "ffe349c33561a72ef63c303ce55a196f6e9fe4376e7d1e43c85c95de99522f7d"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/stepup_destructive.js",
+   "bytes": 6517,
+   "sha256": "faea61f56c11f02520613f18538990c1aadb6cfa1d156a4849df0ddca5cadf99"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/support/fixed_clock.js",
+   "bytes": 1008,
+   "sha256": "d4806951ca8b8d05fb3cd6662cfad980959e493bd271f02017e3e0daf2709f3c"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/tempfile_safety.js",
+   "bytes": 4470,
+   "sha256": "13dad77840b256ce95fc30fd21a34e3279fc145214e10844b9095e207324a8fa"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/temporal.js",
+   "bytes": 4673,
+   "sha256": "ef52bdeee827ece8bb47b673439804d9102ad622feacb8594784c67179289e3a"
+  },
+  {
+   "path": "app/cyberkidz/backend/test/writer_guard.js",
+   "bytes": 12167,
+   "sha256": "554675ac856bf1e0a02333992a5b32779e7bc302a46d5bf1e72e5b7e40d7cc48"
+  },
+  {
+   "path": "app/cyberkidz/bind_localhost.js",
+   "bytes": 686,
+   "sha256": "8f5339e1b8ae2d9c74a71b1e63af24d9c17e4e2b60c8efabb795dbb595ce0f40"
+  },
+  {
+   "path": "app/cyberkidz/cyberkidz-v24-slc-s5n.hosted.html",
+   "bytes": 1080978,
+   "sha256": "49ef18361a880cfe99624eaaa7ed37359fba02a329f6f24e718c7e358a58bb2d"
+  },
+  {
+   "path": "app/cyberkidz/cyberkidz-v24-slc-s5n.html",
+   "bytes": 1081001,
+   "sha256": "76487fa7b5b862b383e00222db470c098024bc77140269d18b11b4f2c404046d"
+  },
+  {
+   "path": "config/preview.example.json",
+   "bytes": 1335,
+   "sha256": "c7863e2aa01f387e8537580f967990ea49e939e1ae2da6a7cfba66e662800b6c"
+  },
+  {
+   "path": "config/recipients.example.json",
+   "bytes": 186,
+   "sha256": "b688590466c267dc7ca12b31a40d5360201d0774489f01de0e23a988529bbe77"
+  },
+  {
+   "path": "docs/NEUTRAL_CANDIDATE_REPORT.md",
+   "bytes": 6930,
+   "sha256": "1432b14b09f75fda5e37c0909c0163d1c6d0db8edd65e609e98647f9fe573334"
+  },
+  {
+   "path": "docs/NEUTRAL_CANDIDATE_REPORT.pdf",
+   "bytes": 59822,
+   "sha256": "4ff7df6975981ef5fc403069a7942630f9fea482f50265f68441916180b635db"
+  },
+  {
+   "path": "docs/rc3/CYBERKIDZ_PREVIEW_RELEASE_REPORT.md",
+   "bytes": 27532,
+   "sha256": "24289efee1b970776e4cf259db93b9bef80610ceb268fc40c7e6c676557f089c"
+  },
+  {
+   "path": "docs/rc3/CYBERKIDZ_PREVIEW_RELEASE_REPORT.pdf",
+   "bytes": 93165,
+   "sha256": "376984770f13b2fae5975a19fe81bf9bdd3f9e5a20d2ee54eae51e789319a908"
+  },
+  {
+   "path": "docs/rc3/rc3_START_HERE.md",
+   "bytes": 1612,
+   "sha256": "e0e54457dbbeea9db097ee465016dafe2cded1e4811e8910b4b24924d90ced25"
+  },
+  {
+   "path": "docs/rc3/rc3_STATUS.json",
+   "bytes": 4399,
+   "sha256": "24be6cca82db9bc6a9c66f91d55e59c999041e571006e5edcffd1cfa85c1d052"
+  },
+  {
+   "path": "evidence/neutral/independence_of_the_two_neutral_previews.json",
+   "bytes": 1345,
+   "sha256": "7f03ccf80eae2ab02e63db7b74a9ed1ff29abe99d59033ae67169186d7581a1f"
+  },
+  {
+   "path": "evidence/neutral/original_media_sha256.json",
+   "bytes": 1682,
+   "sha256": "96777d239c009c3532e2d793296d06760a57ab1c781c177ebcd2bdca7c786fc6"
+  },
+  {
+   "path": "evidence/neutral/results_cyberkidz.json",
+   "bytes": 24956,
+   "sha256": "d45c02489e286578dc0c627747064fab5bb0fe05e1a598ebfd2bd2daf33b919c"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_app_phone.png",
+   "bytes": 88552,
+   "sha256": "d6244b6531d2fdb9503a305baff1106dd0f67f8f61bbdf2df34866bf1e75ca55"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_backend_connected.png",
+   "bytes": 397873,
+   "sha256": "f445de28799366e772b29d8edd759bc3e8dd3405ed14894cf4869612ab42ab88"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_review_messages_end.png",
+   "bytes": 305749,
+   "sha256": "e51f6917ed32fa0177b77012131ec82b2958a550e3d3e8b9947ebc3480b38ff7"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_s3_household_rule.png",
+   "bytes": 315275,
+   "sha256": "921bb977a787ec2ce8f7a80f6cad04a2554125e5882a6c8d2266024298505c3d"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_s4_household_rule.png",
+   "bytes": 298748,
+   "sha256": "86fd93cdc9fa219962ae658ce28d419add9aadc4ca0f4d2e0f7b01a15e938d05"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_s5_corrections.png",
+   "bytes": 305470,
+   "sha256": "c785095ad3ce27e3870e2b9509aedd82bfd7747fe04aee27d51717fce4dd54d6"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_start_desktop.png",
+   "bytes": 328169,
+   "sha256": "d5f3e58ba45546250675de88ea6be0c1dada398f7435ae3f7a0604599fc0e253"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_start_phone.png",
+   "bytes": 744509,
+   "sha256": "cee9d98ebe14bfef8bc99022a1e27e102b857367d09384eb28a95cbee10e0ec0"
+  },
+  {
+   "path": "evidence/neutral/screens/ck_walk_end.png",
+   "bytes": 323663,
+   "sha256": "ba7c7635ab0228f21f4c91198811155e449c230110a09f61e68010458108d3ac"
+  },
+  {
+   "path": "evidence/rc3/SCREENSHOTS_WITHHELD.md",
+   "bytes": 266,
+   "sha256": "de559c7f8b79e74eba34a4455feb5f85c03bef524af440f26ce732c28ace2fd1"
+  },
+  {
+   "path": "evidence/rc3/independence_of_the_two_previews.json",
+   "bytes": 1343,
+   "sha256": "6c7efc2c70320f3b8cf9ce0235b18cf8ab833b39de81385df0352c02f207551a"
+  },
+  {
+   "path": "evidence/rc3/results_cyberkidz.json",
+   "bytes": 24373,
+   "sha256": "41d00dee150babf3743b66f50ef20d14f1549e9b08d0585697d72de788554c4e"
+  },
+  {
+   "path": "evidence/rc3/x228_adversarial_gateway_tests.json",
+   "bytes": 5146,
+   "sha256": "07a8ea71ec41b9cc17e741aa209380c73893bb8123ce583fe0a5652db6fe2c5d"
+  },
+  {
+   "path": "evidence/rc3/x228_adversarial_gateway_tests_analysis.md",
+   "bytes": 1731,
+   "sha256": "bcbd3fd8ba55d17112d1ab6583fb73aef1431d5ca47695b3d02d78bac4a2b3aa"
+  },
+  {
+   "path": "evidence/rc3/x228_ck_heldout_rc2_S4.json",
+   "bytes": 7747,
+   "sha256": "a4ba6d783aff2ebd3746771706f04cc9e6c8f209d27ae7caab2670cc0f2e0437"
+  },
+  {
+   "path": "evidence/rc3/x228_ck_probe_rc1_S3.json",
+   "bytes": 10452,
+   "sha256": "5935d14a3c92ffeec419620930538887bd440d930d2a36c9b81c5585ab79f6e6"
+  },
+  {
+   "path": "evidence/rc3/x228_ck_probe_rc2_S4.json",
+   "bytes": 10457,
+   "sha256": "dbac3de746c02a28729dc60829e4ab78b81f31c329810d49adfb6fd8142b41bc"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/X229_HELDOUT_SEAL_RECORD.json",
+   "bytes": 447,
+   "sha256": "feaebe55f55a79c13cb27a778643ccff37127e87b84e7738766f21ab4ee863d1"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/X229_HELDOUT_v2_SEAL_RECORD.json",
+   "bytes": 359,
+   "sha256": "8355a0500673a0f5cc070db44acd5238143dd45b71135e52f0a1f4af1dd47bbb"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/X229_RC3_FREEZE_RECORD.json",
+   "bytes": 25878,
+   "sha256": "801bc7b1772b881fc2b5bae9c44b213347be429b0e40a4198726b761bf13862b"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/builtin_suites_and_review_rc3_S5_from_disk.json",
+   "bytes": 6558,
+   "sha256": "be8ee3f2e6a1d5c53746c3002d7c865d975eb546e27635e29a50ad804b3f0b66"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/development_set_rc3_S5_from_disk.json",
+   "bytes": 51339,
+   "sha256": "35488befc78574809d46da8c343cb5812d7275db037ddb111a163708b0ff4135"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/heldout_v1_rc2.json",
+   "bytes": 44959,
+   "sha256": "ab33cffc73583afd1b1f3a4a703f44b0ec02348efe5f5f0d100e8bb847147ec0"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/heldout_v1_rc3.json",
+   "bytes": 48930,
+   "sha256": "3a3a728244708a24537e86721c8db2c9794602daf34d713391b5f2738dfd6e62"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/heldout_v2_rc2.json",
+   "bytes": 29605,
+   "sha256": "1c10c00b114952cd94bbdd091cfb310026c1e72fb5710c06e3ad4db0a8fb24ee"
+  },
+  {
+   "path": "evidence/rc3/x229_safeguarding/heldout_v2_rc3.json",
+   "bytes": 32245,
+   "sha256": "e5d0690b3edeae4928952cfd6e56ee66a884fbdfc7f7ea4dabed99d7ea3d4250"
+  },
+  {
+   "path": "gateway/app_cyberkidz.py",
+   "bytes": 5831,
+   "sha256": "ce989dc78cab8a67c6906d3f9199e3c464209140e03530b417e61e08c1a22d4e"
+  },
+  {
+   "path": "gateway/preview_admin.py",
+   "bytes": 13914,
+   "sha256": "11f08f86caed6b226f95fcb9a8c5b4d83dfa79eb4f820a3bc71941831f3d56a9"
+  },
+  {
+   "path": "gateway/preview_core.py",
+   "bytes": 27135,
+   "sha256": "21c94ccbd11b7f2c53e57e30af5346862c5afea43dd22368d93ddf4aaba19d0a"
+  },
+  {
+   "path": "gateway/preview_services.py",
+   "bytes": 8290,
+   "sha256": "d7dbbfc657dddc0704e0916cceb678a52c3e66d991def07e412afcb5b8a8c01f"
+  },
+  {
+   "path": "install/install.sh",
+   "bytes": 2718,
+   "sha256": "3077a33bc5b3cf6c735cf573d007f11f7d1cd4858dd8ab4130a614361191e531"
+  },
+  {
+   "path": "install/requirements.txt",
+   "bytes": 243,
+   "sha256": "913fff7c94ab2c96e421da9f0e2b0cba2120cf7d3c10d0387028fd97e64c3c03"
+  },
+  {
+   "path": "site/assets/favicon.svg",
+   "bytes": 238,
+   "sha256": "f5b313cf056f43b1188ae432bcd4ce31b68abdad1540b8b2678565dc09af8a63"
+  },
+  {
+   "path": "site/assets/preview.css",
+   "bytes": 2526,
+   "sha256": "155974f2e22bc739b03ba1f343c3e12feada634fb6032d319121941b1147b90a"
+  },
+  {
+   "path": "site/templates/base.html",
+   "bytes": 842,
+   "sha256": "f28db1b1d971ec667eedca6c97df274e46d5859a483d0305589ff3d59555302b"
+  },
+  {
+   "path": "site/templates/ended.html",
+   "bytes": 442,
+   "sha256": "4bc81fc649696350077c731f4869eec4e65f870b4f293641f0f4f59ac44cf86e"
+  },
+  {
+   "path": "site/templates/landing.html",
+   "bytes": 226,
+   "sha256": "b57d2b73b93430d605c224433f6ffbdbd1ce8742b0264420d83392699da63adf"
+  },
+  {
+   "path": "site/templates/message.html",
+   "bytes": 264,
+   "sha256": "2ce4a7dc02c9065a112ad8ffbca8983d0edfaa1cc6a1b692479bf6851cd5f34e"
+  },
+  {
+   "path": "site/templates/start.html",
+   "bytes": 2775,
+   "sha256": "f30dfa964f42a915ba5ad73ec07911bc72c439f8e383ab2f2fb7576fadf63eea"
+  },
+  {
+   "path": "systemd/cyberkidz-preview.service",
+   "bytes": 1033,
+   "sha256": "43ce7ba3e3010f101d8e46e3475082af4ef96ef334b0d0ce69e6a332a7b056b3"
+  },
+  {
+   "path": "tests/TEST_CHANGES_RC1_TO_RC2.json",
+   "bytes": 8866,
+   "sha256": "655d3addbafe2a7c7b0c48a955064f291dcef2267361cd6f9d1ed6cab1276021"
+  },
+  {
+   "path": "tests/TEST_CHANGES_RC2_TO_RC3.json",
+   "bytes": 14040,
+   "sha256": "0a9873e5882e84eb5bb6a84aabfb8dfaa7eac42dfd81e1d4dc1983eeb18afd6c"
+  },
+  {
+   "path": "tests/TEST_CHANGES_RC3_TO_RC3N.json",
+   "bytes": 5070,
+   "sha256": "1300e8438ad0ec9ca029a37ffde49cfa9b2d5259978faa3aca5e936a177d00a3"
+  },
+  {
+   "path": "tests/accept_cyberkidz.py",
+   "bytes": 16637,
+   "sha256": "056134438da8a9a3e6b60ff90692bf78617ecb118829e13a2ced04384735aa54"
+  },
+  {
+   "path": "tests/check_independence.py",
+   "bytes": 3520,
+   "sha256": "f3a1c38b9713c529aa2a2f5e3a68c1e7f46bfbee79b345dbeca7a7e8c05055dc"
+  },
+  {
+   "path": "tests/data/original_media_sha256.json",
+   "bytes": 1682,
+   "sha256": "96777d239c009c3532e2d793296d06760a57ab1c781c177ebcd2bdca7c786fc6"
+  },
+  {
+   "path": "tests/data/reviewer_messages.json",
+   "bytes": 4584,
+   "sha256": "4a7eaa93b6d6b3db822332b641daec63fd5606f67c79c9ab91ffbe993fc95613"
+  },
+  {
+   "path": "tests/data/x222_baseline.json",
+   "bytes": 2777,
+   "sha256": "bdad9fe779353ace94d8b4c066a9bea2cad6d238ed545a8ec6a3130c8208d331"
+  },
+  {
+   "path": "tests/lib/classify.py",
+   "bytes": 2687,
+   "sha256": "683be46b22bfc3913ea0d80900f83fc5fa1ecdc169f03a2d474f478d907cebd0"
+  },
+  {
+   "path": "tests/lib/classify2.py",
+   "bytes": 3300,
+   "sha256": "6794ae0856c6321481852f7bdc85bf79487f49096f771fc7dc90779887161927"
+  },
+  {
+   "path": "tests/preview_common.py",
+   "bytes": 22282,
+   "sha256": "979684c4382260961d9d1583b76d972822f082d1a76106dadc65b6e4e6244220"
+  },
+  {
+   "path": "tests/testenv.example.json",
+   "bytes": 1058,
+   "sha256": "d397507d4dbf3549beaffbe65f907951f2604b52716511fc6b4a63d8cd29b88d"
+  },
+  {
+   "path": "tools/assemble_rc2.py",
+   "bytes": 8501,
+   "sha256": "78efc4a62c11b7a5ca690f1dc8b7cbc91f738f119bfa68653510dc793e2998ad"
+  },
+  {
+   "path": "tools/assemble_rc3.py",
+   "bytes": 11425,
+   "sha256": "3e98328de0832016d1c26b482e4e0370ef72649a39ef661266dd5fec2b427341"
+  },
+  {
+   "path": "tools/dev_check_ck.js",
+   "bytes": 3187,
+   "sha256": "93ada475b986035c03261edf9a7a297899935f6014ac3f7d42b988b55b69859b"
+  },
+  {
+   "path": "tools/dev_ck_suites_review.py",
+   "bytes": 3916,
+   "sha256": "018dbe7edbf957f584755117adacabf48077930408574c1325162489d7174b14"
+  },
+  {
+   "path": "tools/make_cyberkidz_s3.py",
+   "bytes": 6170,
+   "sha256": "cece7bb013c0a6ca472ca3e41e7743aaedbf8d569c3f5cd08e78f24efd913ebe"
+  },
+  {
+   "path": "tools/make_cyberkidz_s4.py",
+   "bytes": 4655,
+   "sha256": "0dd380bf0f5dd682e8064f1d0ce57086873b1fd2d2c80c5a7e9fb0b155b7aaf0"
+  },
+  {
+   "path": "tools/make_cyberkidz_s5.py",
+   "bytes": 9327,
+   "sha256": "c2f284133b9e029b6e01da6e66543f92abaf9f9e060c6f3f438734abf768ccc7"
+  },
+  {
+   "path": "tools/make_tests_rc2.py",
+   "bytes": 8437,
+   "sha256": "63d5131c79671b1fc363482d00e7daaeb7e28cbb228d7db163f4abe409edb9cd"
+  },
+  {
+   "path": "tools/make_tests_rc3.py",
+   "bytes": 13784,
+   "sha256": "3d03fa7b3dce9db7ba71f97011cba03ca281a74868ce519d21fd88a07ab42d96"
+  },
+  {
+   "path": "tools/neutral/assemble_rc3n.py",
+   "bytes": 6878,
+   "sha256": "0ec435b3fc4d31205e889922f0286e88672646ac72debf772a6df9bc2b687164"
+  },
+  {
+   "path": "tools/neutral/make_neutral_ck.py",
+   "bytes": 8150,
+   "sha256": "2151a98aba34eefb2f6d3426927f5562cfa47e265a3b0263f6ac6b5ef83b56cf"
+  },
+  {
+   "path": "tools/neutral/make_tests_rc3n.py",
+   "bytes": 5522,
+   "sha256": "3368911a88c94d09144ea547bb3b54f40a45d0c83917f360e383426f947d1d15"
+  },
+  {
+   "path": "tools/neutral/neutral_media.py",
+   "bytes": 3209,
+   "sha256": "4481fe2e013bc779bb1bc16adcdc02971d70354f714af2e806777c415f543b93"
+  },
+  {
+   "path": "tools/s5_rules.py",
+   "bytes": 5017,
+   "sha256": "65534e31492e949e700c12dcbfbbc602b57aa51eeef4774daf079bcd886afc59"
+  }
+ ],
+ "status": {
+  "package": "CYBERKIDZ_STANDALONE_PREVIEW_1.0.0-rc3-neutral",
+  "application": "CyberKidz",
+  "version": "1.0.0-rc3-neutral",
+  "status": "NEUTRAL-ASSET ADULT-ONLY RESEARCH DEMONSTRATION CANDIDATE — NOT READY FOR EXTERNAL ACCESS",
+  "date": "2026-11-24",
+  "differs_from": "1.0.0-rc3: neutral placeholders instead of the Captain Commander artwork, clips and theme",
+  "local_acceptance": {
+   "pass": 57,
+   "fail": 0,
+   "recorded": 0
+  },
+  "hosted_acceptance": "not run (no host, domain or certificate)",
+  "use_with_children": "not permitted: adult-only research demonstration (Founder directive X-229)",
+  "rights": "no rights record for the original artwork; this build contains none of it; the ownership of the character (record B4) is not settled"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "port": 8790,
+ "env": "production",
+ "enabled": false,
+ "lockReason": "PRODUCTION: NOT READY \u2014 requires TLS/hosting, providers, external reviews, full gate",
+ "allowedOrigins": [],
+ "familyTimezone": "Europe/Stockholm"
+}

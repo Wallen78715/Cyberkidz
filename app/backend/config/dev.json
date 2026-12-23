@@ -1,0 +1,7 @@
+{
+ "port": 8787,
+ "env": "dev",
+ "note": "developer-only; mock/sandbox services allowed",
+ "familyTimezone": "Europe/Stockholm",
+ "devFixtureCurfew": "23:59"
+}

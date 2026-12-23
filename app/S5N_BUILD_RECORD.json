@@ -1,0 +1,272 @@
+{
+ "inputs": {
+  "local": "a6fb2f4b76804fafaf333f2785bb78a25b8e9267a12818e41065c80242260ae8",
+  "hosted": "281826b051f82415df3f0da6b9cb5b4275b35f3bad2ee2ae9bce64bc64083975"
+ },
+ "outputs": {
+  "local": {
+   "file": "cyberkidz-v24-slc-s5n.html",
+   "sha256": "76487fa7b5b862b383e00222db470c098024bc77140269d18b11b4f2c404046d",
+   "bytes": 1081001,
+   "media_replaced": 22,
+   "alt_texts_replaced": 10
+  },
+  "hosted": {
+   "file": "cyberkidz-v24-slc-s5n.hosted.html",
+   "sha256": "49ef18361a880cfe99624eaaa7ed37359fba02a329f6f24e718c7e358a58bb2d",
+   "bytes": 1080978,
+   "media_replaced": 22,
+   "alt_texts_replaced": 10
+  }
+ },
+ "media": [
+  {
+   "original_sha256": "eac3930c60aa1835a297b545b77947d81581626cd00791d1259c2118e68e682b",
+   "original_bytes": 240668,
+   "type": "audio/mpeg",
+   "placeholder_sha256": "9dd8d4880be62d6c1e34d537ccb546898493f643b8a7047f0aeae983a8a04db0",
+   "placeholder_bytes": 4304,
+   "placeholder": "1 s silence"
+  },
+  {
+   "original_sha256": "b114d756388fa0d54d37df6e6f555e8821393c862e2dd1439edc19ddf828f105",
+   "original_bytes": 77708,
+   "type": "image/jpeg",
+   "placeholder_sha256": "b455ef274f6b750f2f3169d8c20e962f6e72c0d777b4f6a65d134c61f6e60be6",
+   "placeholder_bytes": 32530,
+   "placeholder": "800x774"
+  },
+  {
+   "original_sha256": "8099f44531591711b87ff23cd4185076fe8902cf0a0b9710224faa4437abd869",
+   "original_bytes": 25945,
+   "type": "image/jpeg",
+   "placeholder_sha256": "8f3f7e332a0c1a8eb78bf991337b321ba8ec11204bf1a4bf8f330e56ca8b1e94",
+   "placeholder_bytes": 34550,
+   "placeholder": "1000x563"
+  },
+  {
+   "original_sha256": "fbcaf3beb665b235d25fc8487c21c1ea2264d4fba18c07fb29ca34b3d5ad62b5",
+   "original_bytes": 23084,
+   "type": "image/jpeg",
+   "placeholder_sha256": "8f3f7e332a0c1a8eb78bf991337b321ba8ec11204bf1a4bf8f330e56ca8b1e94",
+   "placeholder_bytes": 34550,
+   "placeholder": "1000x563"
+  },
+  {
+   "original_sha256": "f6d5f426f94aa4ec13afeab695489004a1256ec563e0da91606778404a6f80bb",
+   "original_bytes": 25982,
+   "type": "image/jpeg",
+   "placeholder_sha256": "8f3f7e332a0c1a8eb78bf991337b321ba8ec11204bf1a4bf8f330e56ca8b1e94",
+   "placeholder_bytes": 34550,
+   "placeholder": "1000x563"
+  },
+  {
+   "original_sha256": "fcefcfbea29fe1d6cea34a5889fb835d485f7d242430838427e332206b43c480",
+   "original_bytes": 1011355,
+   "type": "video/mp4",
+   "placeholder_sha256": "c63ee0d3e00e4314c47f518d1294c8b0aad7e95adcc96dad861b66fa5bbdd5ad",
+   "placeholder_bytes": 17536,
+   "placeholder": "960x544, 8 s"
+  },
+  {
+   "original_sha256": "224365944c9631c5b1d92447882c8389aa74eee140ad7526cfddbdf318c2c855",
+   "original_bytes": 1053766,
+   "type": "video/mp4",
+   "placeholder_sha256": "c63ee0d3e00e4314c47f518d1294c8b0aad7e95adcc96dad861b66fa5bbdd5ad",
+   "placeholder_bytes": 17536,
+   "placeholder": "960x544, 8 s"
+  },
+  {
+   "original_sha256": "0e01c4beb4694df9cf5d0fafa6136bb4436b559fb3c5c8adecf199e084fe89bd",
+   "original_bytes": 577833,
+   "type": "video/mp4",
+   "placeholder_sha256": "241eda0e1dfc1180790f54d20b2db68764c8883af29c8e4adeefe200435a6992",
+   "placeholder_bytes": 15756,
+   "placeholder": "854x484, 8 s"
+  },
+  {
+   "original_sha256": "16ec95da72de876afe7e8c0c36312340bd8df4fce1a2c6bc9d0f8ce3b921d793",
+   "original_bytes": 626038,
+   "type": "video/mp4",
+   "placeholder_sha256": "10d7f724b4e3045b62f37b619a0fe3c4cce96b1b355bd22003ceeba8d81b98ae",
+   "placeholder_bytes": 13477,
+   "placeholder": "768x436, 8 s"
+  },
+  {
+   "original_sha256": "ce3003877d3cb959aaef266f4c38b4c39bdfb46916bd875d125985a1a2c5af2b",
+   "original_bytes": 922136,
+   "type": "video/mp4",
+   "placeholder_sha256": "10d7f724b4e3045b62f37b619a0fe3c4cce96b1b355bd22003ceeba8d81b98ae",
+   "placeholder_bytes": 13477,
+   "placeholder": "768x436, 8 s"
+  },
+  {
+   "original_sha256": "bbb46c1b0e3bb4f99cdb8090f5da2d0fb0f3d9b07880eb165924e909838636be",
+   "original_bytes": 421624,
+   "type": "video/mp4",
+   "placeholder_sha256": "10d7f724b4e3045b62f37b619a0fe3c4cce96b1b355bd22003ceeba8d81b98ae",
+   "placeholder_bytes": 13477,
+   "placeholder": "768x436, 8 s"
+  },
+  {
+   "original_sha256": "0adf55e3a048f846263ba2b845c4d90dbf6a8b7e6ce5c7b7872bc468361de231",
+   "original_bytes": 420426,
+   "type": "video/mp4",
+   "placeholder_sha256": "10d7f724b4e3045b62f37b619a0fe3c4cce96b1b355bd22003ceeba8d81b98ae",
+   "placeholder_bytes": 13477,
+   "placeholder": "768x436, 8 s"
+  },
+  {
+   "original_sha256": "4f8faf8734b624ed2f38d9ffe5fc2c5b45d33ac7d6d93f71db6fdcb021c72b31",
+   "original_bytes": 96519,
+   "type": "image/jpeg",
+   "placeholder_sha256": "a8be7e80682f7dc68c8e14c251fc45727cc166f33f383aca37e371f5a39c3fd8",
+   "placeholder_bytes": 31914,
+   "placeholder": "960x544"
+  },
+  {
+   "original_sha256": "6c9806b7928f55156fda4a54b2b62fe42f9347e4a97cbd34ca9a2cf728fe6442",
+   "original_bytes": 73191,
+   "type": "image/jpeg",
+   "placeholder_sha256": "a8be7e80682f7dc68c8e14c251fc45727cc166f33f383aca37e371f5a39c3fd8",
+   "placeholder_bytes": 31914,
+   "placeholder": "960x544"
+  },
+  {
+   "original_sha256": "16233e42b9233a90973d815eecaae8d19df9f40b4ab623e89e514bd956390fd2",
+   "original_bytes": 15351,
+   "type": "image/jpeg",
+   "placeholder_sha256": "3e42d4f5be7ae05d5da13d2a9d16b74df2ca395aeb50c60497eb37c35f74bf25",
+   "placeholder_bytes": 5177,
+   "placeholder": "280x280"
+  },
+  {
+   "original_sha256": "103e9e5fbe392bacc52c1baeb295711c07fd9ac98be4fdb57a5e9b1c34cf5c0a",
+   "original_bytes": 71311,
+   "type": "image/jpeg",
+   "placeholder_sha256": "6423c38806d4c480212459e0d364a5030b647db8d107e44c7ce9f05da6839568",
+   "placeholder_bytes": 26696,
+   "placeholder": "854x484"
+  },
+  {
+   "original_sha256": "80843586f426ee31f2ec3d1af143d96c271356c2c0d7867ae4e88a247371b467",
+   "original_bytes": 32020,
+   "type": "image/jpeg",
+   "placeholder_sha256": "0185123adfd46ffc3366848ee3bf7e018d8367d2620c189b1c140dea000204a3",
+   "placeholder_bytes": 19789,
+   "placeholder": "640x362"
+  },
+  {
+   "original_sha256": "b505fa58d15b355de028cfafdce543907d930db293894ccecc75fa3145e16725",
+   "original_bytes": 58749,
+   "type": "image/jpeg",
+   "placeholder_sha256": "f0ed64badffd12ebba58c2d0fe782d20b05aec3db0c271158dd4c73b43b46ca8",
+   "placeholder_bytes": 24249,
+   "placeholder": "768x436"
+  },
+  {
+   "original_sha256": "01577c0fa865a804f43958fb4db179a0eef4ba704ccbe8ebefe1930195149302",
+   "original_bytes": 30632,
+   "type": "image/jpeg",
+   "placeholder_sha256": "0185123adfd46ffc3366848ee3bf7e018d8367d2620c189b1c140dea000204a3",
+   "placeholder_bytes": 19789,
+   "placeholder": "640x362"
+  },
+  {
+   "original_sha256": "e34f9af821049958db97355cd7b6f958e8676cb120dde0b575ed98f77078c3e2",
+   "original_bytes": 51747,
+   "type": "image/jpeg",
+   "placeholder_sha256": "0185123adfd46ffc3366848ee3bf7e018d8367d2620c189b1c140dea000204a3",
+   "placeholder_bytes": 19789,
+   "placeholder": "640x362"
+  }
+ ],
+ "text": [
+  {
+   "id": "N3a",
+   "old": "PROTOTYPE · Captain Commander character by <studio name>",
+   "new": "PROTOTYPE · NEUTRAL DEMONSTRATION BUILD · character artwork not included (rights not on file)"
+  },
+  {
+   "id": "N3b",
+   "old": "Seven embedded <studio name> clips · Captain state machine",
+   "new": "Seven neutral placeholder clips (the <studio name> clips are not included: rights not on file) · Captain state machine"
+  },
+  {
+   "id": "N3c",
+   "old": "\"Mystery Agent Lion\" — Captain's own theme. A thirty-second excerpt from the registered original track. Press play if you want it — Captain never autoplays music.",
+   "new": "Captain's theme is not included in this neutral demonstration build (rights not on file); the player holds one second of silence. Captain never autoplays music."
+  },
+  {
+   "id": "N3d",
+   "old": "x:'A cinematic character by <studio name>. Not a mascot",
+   "new": "x:'A cinematic character (its artwork is not included in this neutral build). Not a mascot"
+  },
+  {
+   "id": "N3e",
+   "old": "x:'Real footage, a live state machine:",
+   "new": "x:'Placeholder footage in this neutral build, a live state machine:"
+  },
+  {
+   "id": "N3f",
+   "old": "2:'Seven golden <studio name> clips, checksum-frozen",
+   "new": "2:'Seven neutral placeholder clips in place of the <studio name> clips (rights not on file), checksum-verified"
+  },
+  {
+   "id": "N3g",
+   "old": "stills:'4/4 sha1 re-verified vs originals',golden:'7/7 byte-for-byte vs masters + runtime FNV',theme:'sha1 8a874890d2a4 verified'",
+   "new": "stills:'neutral placeholders (originals not included: rights not on file)',golden:'7/7 neutral placeholders + runtime FNV',theme:'not included (one second of silence)'"
+  },
+  {
+   "id": "N3h",
+   "old": "sourceType:'<studio name> approved footage'",
+   "new": "sourceType:'neutral placeholder (<studio name> footage not included: rights not on file)'"
+  }
+ ],
+ "alt_text": {
+  "pattern": "alt=\"Captain Commander[^\"]*\"",
+  "new": "alt=\"Placeholder: Captain Commander artwork not included in this neutral build\""
+ },
+ "integrity": {
+  "local": {
+   "before": {
+    "skyline": "94b2c80b",
+    "celebrate": "4832a492",
+    "talk": "8ab067b7",
+    "encourage": "9ebe8b77",
+    "gold": "cfc1ffdf",
+    "desert": "731433d8",
+    "city": "a981fbe0"
+   },
+   "after": {
+    "skyline": "b9cfaa17",
+    "celebrate": "b9cfaa17",
+    "talk": "99b7c1a6",
+    "encourage": "c9385660",
+    "gold": "c9385660",
+    "desert": "c9385660",
+    "city": "c9385660"
+   }
+  },
+  "hosted": {
+   "before": {
+    "skyline": "94b2c80b",
+    "celebrate": "4832a492",
+    "talk": "8ab067b7",
+    "encourage": "9ebe8b77",
+    "gold": "cfc1ffdf",
+    "desert": "731433d8",
+    "city": "a981fbe0"
+   },
+   "after": {
+    "skyline": "b9cfaa17",
+    "celebrate": "b9cfaa17",
+    "talk": "99b7c1a6",
+    "encourage": "c9385660",
+    "gold": "c9385660",
+    "desert": "c9385660",
+    "city": "c9385660"
+   }
+  }
+ }
+}

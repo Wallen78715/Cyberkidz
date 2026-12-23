@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# secrets - never commit
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+config/local.json
+
+# runtime state
+*.log
+*.db
+*.sqlite
+state/
+logs/
+.DS_Store
+Thumbs.db
+
+# build output
+dist/
+build/
+.cache/

@@ -1,0 +1,377 @@
+{
+ "manifest": "cyberkidz-final-gate",
+ "version": "3.7",
+ "phases": [
+  {
+   "id": "S-INT",
+   "suite": "test/integration.js",
+   "expect": 34,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-PRIV",
+   "suite": "test/privacy_ops.js",
+   "expect": 8,
+   "required": true,
+   "fresh_server": false,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-H1",
+   "suite": "test/health_exposure.js (H-1: /health exposes liveness/readiness only)",
+   "expect": 5,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-V2",
+   "suite": "test/integration_v2.js",
+   "expect": 12,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-DESTR",
+   "suite": "test/destruction.js",
+   "expect": 20,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-XFAM",
+   "suite": "test/crossfamily.js",
+   "expect": 17,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-ISO",
+   "suite": "test/family_isolation.js (CK-D18: read, write and attribution isolation, context attacks)",
+   "expect": 45,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-LICAUTH",
+   "suite": "test/licence_authority.js (CK-D19 D19-A: no self-attested competency)",
+   "expect": 22,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-STEPUP",
+   "suite": "test/stepup_destructive.js (CK-D19 D19-B: step-up for destructive child-account actions)",
+   "expect": 15,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-MISS",
+   "suite": "test/missions.js",
+   "expect": 21,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-AUTH",
+   "suite": "test/authmatrix.js",
+   "expect": 21,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-CONC",
+   "suite": "test/concurrency.js",
+   "expect": 6,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "count"
+  },
+  {
+   "id": "S-MIGR",
+   "suite": "drill:migration",
+   "expect": 4,
+   "required": true,
+   "fresh_server": false,
+   "part": "drills",
+   "evidence": "measured"
+  },
+  {
+   "id": "S-CONF",
+   "suite": "drill:configkill",
+   "expect": 3,
+   "required": true,
+   "fresh_server": false,
+   "part": "drills",
+   "evidence": "measured"
+  },
+  {
+   "id": "S-CORPUS",
+   "suite": "client:corpus",
+   "expect": 618,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "measured"
+  },
+  {
+   "id": "S-REGRESS",
+   "suite": "client:harness",
+   "expect": 1,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "measured"
+  },
+  {
+   "id": "S-FG",
+   "suite": "test/falsegreen.js",
+   "expect": 28,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-BKUP",
+   "suite": "test/backup_integrity.js",
+   "expect": 13,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-RESTART",
+   "suite": "test/restart_integrity.js",
+   "expect": 6,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "count"
+  },
+  {
+   "id": "S-MARATHON",
+   "suite": "build/marathon.js",
+   "expect": 17,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "count"
+  },
+  {
+   "id": "S-HARD",
+   "suite": "test/hardening.js",
+   "expect": 12,
+   "required": true,
+   "fresh_server": true,
+   "part": "hard",
+   "evidence": "count"
+  },
+  {
+   "id": "S-LOCK",
+   "suite": "test/hardening.js (seed→restart→verify)",
+   "expect": 2,
+   "required": true,
+   "fresh_server": true,
+   "part": "hard",
+   "evidence": "count"
+  },
+  {
+   "id": "S-CORS",
+   "suite": "test/cors_failclosed.js (staging TLS)",
+   "expect": 5,
+   "required": true,
+   "fresh_server": true,
+   "part": "hard",
+   "evidence": "count"
+  },
+  {
+   "id": "S-PROTO",
+   "suite": "test/protocol_hardening.js",
+   "expect": 40,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-PROP",
+   "suite": "test/property_torture.js",
+   "expect": 18,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "count"
+  },
+  {
+   "id": "S-LEGACY",
+   "suite": "test/missions.js legacy-seed→restart→legacy-verify",
+   "expect": 3,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-TEMPORAL",
+   "suite": "test/temporal.js",
+   "expect": 11,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "count"
+  },
+  {
+   "id": "S-CLOCK",
+   "suite": "test/curfew_clock.js (explicit controlled-time curfew boundaries)",
+   "expect": 27,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "count"
+  },
+  {
+   "id": "S-TZ",
+   "suite": "test/temporal.js tzprobe × 4 server timezones",
+   "expect": 4,
+   "required": true,
+   "fresh_server": true,
+   "part": "B",
+   "evidence": "measured"
+  },
+  {
+   "id": "S-FORTRESS-A",
+   "suite": "test/fortress_a.js",
+   "expect": 22,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-TEMPFILE",
+   "suite": "test/tempfile_safety.js",
+   "expect": 11,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-WRITER",
+   "suite": "test/writer_guard.js (hostile writer-ownership battery, throwaway repos)",
+   "expect": 34,
+   "required": true,
+   "fresh_server": false,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-PIN",
+   "suite": "test/pin_kdf.js",
+   "expect": 30,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-PIN-LEGACY",
+   "suite": "test/pin_kdf.js legacy (dev fixture seam)",
+   "expect": 3,
+   "required": true,
+   "fresh_server": true,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-BROWSER",
+   "suite": "automation/browser_security.spec.js (real chromium)",
+   "expect": 19,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "count"
+  },
+  {
+   "id": "S-SCALE",
+   "suite": "test/ledger_scale.js (1k/5k/20k synthetic)",
+   "expect": "exit-code",
+   "required": true,
+   "fresh_server": false,
+   "part": "A",
+   "evidence": "exit-code"
+  },
+  {
+   "id": "S-SOAK",
+   "suite": "test/soak.js (bounded 70s, owns and identity-proves its server)",
+   "expect": 13,
+   "required": true,
+   "fresh_server": false,
+   "part": "A",
+   "evidence": "count"
+  },
+  {
+   "id": "S-BIND",
+   "suite": "test/gate_binding.js (the verdict itself under attack)",
+   "expect": 13,
+   "required": true,
+   "fresh_server": false,
+   "part": "drills",
+   "evidence": "count"
+  },
+  {
+   "id": "S-CLOSURE",
+   "suite": "test/closure_specs.js (§096/§097/§098 mechanics under attack)",
+   "expect": 16,
+   "required": true,
+   "fresh_server": false,
+   "part": "drills",
+   "evidence": "count"
+  },
+  {
+   "id": "S-CSP",
+   "suite": "automation/csp_strict.spec.js (strict client CSP on the served document: binding, attacks, no dead buttons)",
+   "expect": 23,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "count"
+  },
+  {
+   "id": "S-UI",
+   "suite": "automation/ui_truth.spec.js (Beauty Final truth gate: contrast, targets, focus, reduced motion, truthful bridge)",
+   "expect": 7,
+   "required": true,
+   "fresh_server": false,
+   "part": "client",
+   "evidence": "count"
+  }
+ ],
+ "directive": "CK-FINAL-01",
+ "binding": "Repair 1: a verdict counts only phases executed in ONE run (gate_run.js), bound to the exact source and re-derived from captured output."
+}

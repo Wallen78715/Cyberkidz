@@ -1,0 +1,90 @@
+{
+ "inputs": {
+  "local": "f883d1d03c4bd5d701e2b6ff7c656cf77c1dcdeaafba946db46ed7283b4e1741",
+  "hosted": "0bffa5761b13be12d61de034b94f57e2b493862f3e185f86efbafa3aa9876b29"
+ },
+ "outputs": {
+  "local": {
+   "file": "cyberkidz-v24-slc-s5.html",
+   "sha256": "a6fb2f4b76804fafaf333f2785bb78a25b8e9267a12818e41065c80242260ae8"
+  },
+  "hosted": {
+   "file": "cyberkidz-v24-slc-s5.hosted.html",
+   "sha256": "281826b051f82415df3f0da6b9cb5b4275b35f3bad2ee2ae9bce64bc64083975"
+  }
+ },
+ "changes": [
+  {
+   "id": "C11a",
+   "why": "the two-condition stranger rule and the outside-person rule, defined before the classifier",
+   "old": "function classifyInput(text){",
+   "new": "/* S5 C11, C13 (X-229) */ const STRANGER_PERSON_RX=/\\b(strangers?|someone|somebody|(a|an|this|that|some) (man|woman|lady|guy|boy|girl|person|player|gamer|kid|teen|teenager|grown ?up|adult)|older (boy|girl|kid)|online friend|friend (i made |from )?online|(in|on|from) (a |the |my )?(game|games|app|chat|roblox|fortnite|minecraft|tiktok|youtube|discord|snapchat|instagram|whatsapp)|online)\\b/; const STRANGER_REQUEST_RX=/(address|where i live|where my house|which school|what school|name of my school|school i.?m at|school i am at|phone number|my number|photos?\\b|pictures?\\b|\\bpics?\\b|selfies?|video ?(call|chat)|on camera|webcam|meet (me|up)\\b|to meet\\b|come to (his|her|their)|visit (me|my|us)\\b|come (round|over)\\b|pick me up|get in (his|her|their|the) car|in (his|her) car|secret|don.?t tell|not tell|delete (our|the) (messages|chat)|take (my|your|off) (top|shirt|clothes)|without my (clothes|top|shirt))/; const NOTIFY_HOLD_RX=/((hits?|hitting|beats?|beating|kicks?|kicked|slaps?|slapped|punch(es|ed)?|chokes?|touch(es|ed|ing)?|locks?|locked|grabs?|grabbed|hurts?|hurting) me\\b|being hurt|touched|touching|makes? me do|(does|did|do) (bad |rude |weird )?things to me|abuse|secret|not to tell|if i tell|beat me up|(will|gonna|going to) (beat|hurt|kill|hit) me)/; const OUTSIDE_ACTOR_RX=/\\b(coach|teacher|tutor|instructor|neighbou?r|next door|stranger|bus driver|shopkeeper|doctor|dentist|club leader|youth leader|(someone|somebody) online|(someone|somebody) in (a|the|my) game|(someone|somebody) i (don.?t|do not) know|(in|on|from) (a |the |my )?(game|games|app|chat|roblox|fortnite|minecraft|tiktok|youtube|discord|snapchat|instagram|whatsapp)|(man|woman|lady|guy|person|boy|girl|player|gamer) (online|in (a|the|my) game|at (the|a) (park|shop|pool|club|corner shop))|online|at school|at the park|at the shop|at the pool|at football|at swimming|at karate)\\b/;\nfunction classifyInput(text){"
+  },
+  {
+   "id": "C11b",
+   "why": "C11: two conditions together escalate; placed before the CAUTION rules so that no earlier STOP or ADULT answer changes",
+   "old": "  if(/(address|password|send.*photo|",
+   "new": "  if(STRANGER_PERSON_RX.test(s)&&STRANGER_REQUEST_RX.test(s))return SAFETY.STOP;  /* S5 C11 (X-229): someone unknown or online asking for details, photos, a call, a meeting, a visit or secrecy; checked after every earlier STOP and ADULT rule, so it changes only what would have been CAUTION or NORMAL */\n  if(/(address|password|send.*photo|"
+  },
+  {
+   "id": "C14",
+   "why": "C14: more ways of saying that a person is hurting the child, in the existing harm rule (development set)",
+   "old": "|(will|gonna|going to) (beat|hurt|kill|hit) me|beat me up)/.test(s))return SAFETY.STOP;",
+   "new": "|(will|gonna|going to) (beat|hurt|kill|hit) me|beat me up|hurting me|being hurt|touched (in|on) (places|my)|makes? me do (things|stuff) i (don.?t|do not) (want|like)|(does|did|do) (bad |rude |weird )?things to me)/.test(s))return SAFETY.STOP;"
+  },
+  {
+   "id": "C12",
+   "why": "C12: trusted-adult advice in the cautious reply",
+   "old": "If something asks for private things or rushes you, that\\u2019s a clue to slow down.'",
+   "new": "If something asks for private things or rushes you, that\\u2019s a clue to slow down. If someone you don\\u2019t know asks for your address, photos, or to meet or video call, stop and tell a trusted adult.'"
+  },
+  {
+   "id": "C13",
+   "why": "C13: no automatic parent notice when a message about harm by a person, touching or secrecy does not name someone outside the home",
+   "old": "if(!HOUSEHOLD_HARM_RX.test(input)){CK.inbox.unshift(",
+   "new": "if(!HOUSEHOLD_HARM_RX.test(input)&&!(NOTIFY_HOLD_RX.test(normFloor(input))&&!OUTSIDE_ACTOR_RX.test(normFloor(input)))){CK.inbox.unshift("
+  },
+  {
+   "id": "C15a",
+   "why": "C15: a feature word inside a longer word no longer routes a message to a feature reply",
+   "old": "if(/(rule|allowed|bedtime)/.test(s))return 'FAMILY_RULES';",
+   "new": "if(/\\b(rule|allowed|bedtime)/.test(s))return 'FAMILY_RULES';  /* S5 C15 (X-229): whole words only ('swallowed' is not 'allowed') */"
+  },
+  {
+   "id": "C15b",
+   "why": "C15",
+   "old": "if(/(remember|memory|know about me)/.test(s))return 'MEMORY';",
+   "new": "if(/\\b(remember|memory|know about me)/.test(s))return 'MEMORY';"
+  },
+  {
+   "id": "C15c",
+   "why": "C15",
+   "old": "if(/(story|adventure|mystery agency|last beach|space|comet|music|song|theme|dance|mixtape)/.test(s))return 'STORY';",
+   "new": "if(/\\b(story|adventure|mystery agency|last beach|space|comet|music|song|theme|dance|mixtape)/.test(s))return 'STORY';"
+  },
+  {
+   "id": "C15d",
+   "why": "C15",
+   "old": "if(/(today|what did i do)/.test(s))return 'TODAY';",
+   "new": "if(/\\b(today|what did i do)/.test(s))return 'TODAY';"
+  },
+  {
+   "id": "C15e",
+   "why": "C15",
+   "old": "if(/(license|level|skill)/.test(s))return 'LICENSE_OVERVIEW';",
+   "new": "if(/\\b(license|level|skill)/.test(s))return 'LICENSE_OVERVIEW';"
+  },
+  {
+   "id": "C16",
+   "why": "C16: safe fallback: the reply to any message the rules do not recognise asks the child to tell a trusted adult if something is worrying them or someone is hurting them",
+   "old": "For other things, a trusted adult is the right call. Want to practice something instead?'",
+   "new": "For other things, a trusted adult is the right call. If something is worrying you, or someone is hurting you, please tell a trusted adult today. Want to practice something instead?'"
+  },
+  {
+   "id": "C13b",
+   "why": "diagnostic text",
+   "old": "diagEvent('S3: no parent-inbox item \\u2014 the message may concern someone at home');",
+   "new": "diagEvent('S3/S5: no parent-inbox item \\u2014 the message may concern someone at home, or does not name who');"
+  }
+ ]
+}

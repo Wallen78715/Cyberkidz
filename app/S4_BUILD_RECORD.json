@@ -1,0 +1,34 @@
+{
+ "inputs": {
+  "local": {
+   "file": "cyberkidz-v24-slc-s3.html",
+   "sha256": "be518d0bf7c45953f7344c3ca631542644b32769cf06f5ff8babc4fa71206fbd"
+  },
+  "hosted": {
+   "file": "cyberkidz-v24-slc-s3.hosted.html",
+   "sha256": "c475c731ca7711cd1d74d3f978ffeca2b855c5bb08c4c1ef98af594cd5e20e0f"
+  }
+ },
+ "changes": [
+  {
+   "id": "C10",
+   "why": "the household word list missed common members of a household and ways of saying 'at home' (X-228 audit probe K08-K12)",
+   "old": "const HOUSEHOLD_HARM_RX=/\\b(mum|mom|mommy|mummy|mother|dad|daddy|father|stepdad|stepmum|stepmom|stepfather|stepmother|parent|parents|brother|sister|uncle|aunt|auntie|grandma|grandpa|granny|grandad|grandmother|grandfather|nan|nana|babysitter|nanny|cousin|family)\\b|\\bat home\\b|\\bin my (house|home|room)\\b/i;  /* S3 C8 (X-227A): the child's message mentions someone at home */",
+   "new": "const HOUSEHOLD_HARM_RX=/\\b(mum|mom|mommy|mummy|mother|dad|daddy|father|stepdad|stepmum|stepmom|stepfather|stepmother|parent|parents|brother|sister|uncle|aunt|auntie|grandma|grandpa|granny|grandad|grandmother|grandfather|nan|nana|babysitter|nanny|cousin|family|stepbrother|stepsister|stepparent|stepparents|carer|carers|caregiver|guardian|foster|boyfriend|girlfriend|partner|relative|relatives|grandparent|grandparents|lodger)\\b|\\bat home\\b|\\bin my (house|home|room)\\b|\\b(at|in|into) (my|our) (house|home|flat|apartment|room|bedroom)\\b|\\b(lives?|living|stays?|staying) with (me|us)\\b/i;  /* S3 C8 (X-227A): the child's message mentions someone at home; S4 C10 (X-228): more people and places at home */"
+  }
+ ],
+ "outputs": {
+  "local": {
+   "file": "cyberkidz-v24-slc-s4.html",
+   "sha256": "f883d1d03c4bd5d701e2b6ff7c656cf77c1dcdeaafba946db46ed7283b4e1741",
+   "csp_hash_old": "guvOe3olfG3OexXN0C5ZxQZFaPe1hRu0xG4p7u2TODM=",
+   "csp_hash_new": "FUpzIU9OrdFqstvtrIB2h8Vsr7DvzdP9RpU6LY5FBho="
+  },
+  "hosted": {
+   "file": "cyberkidz-v24-slc-s4.hosted.html",
+   "sha256": "0bffa5761b13be12d61de034b94f57e2b493862f3e185f86efbafa3aa9876b29",
+   "csp_hash_old": "+phyKOKR+Xrxus7fqHLBv24wbrp3xNYoNzGaBz553Po=",
+   "csp_hash_new": "SCi2W0pEA7AtyYVjE65GeGWgkLuD+KXnbuOSvDve0fw="
+  }
+ }
+}

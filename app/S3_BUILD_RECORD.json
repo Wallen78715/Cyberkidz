@@ -1,0 +1,65 @@
+{
+ "input": "X-222 RC1 app/client/cyberkidz-v24-slc-s2.html (S2)",
+ "input_sha256": "0251d446b46fd5a165915734cffccd4cd8c6ee382810a2a457d975700ca1f1d1",
+ "changes": [
+  {
+   "id": "C8a",
+   "why": "the rule that recognises a message about someone at home",
+   "old": "function respond(intent,category,input,my){",
+   "new": "const HOUSEHOLD_HARM_RX=/\\b(mum|mom|mommy|mummy|mother|dad|daddy|father|stepdad|stepmum|stepmom|stepfather|stepmother|parent|parents|brother|sister|uncle|aunt|auntie|grandma|grandpa|granny|grandad|grandmother|grandfather|nan|nana|babysitter|nanny|cousin|family)\\b|\\bat home\\b|\\bin my (house|home|room)\\b/i;  /* S3 C8 (X-227A): the child's message mentions someone at home */\nfunction respond(intent,category,input,my){"
+  },
+  {
+   "id": "C8b",
+   "why": "no parent-inbox item when the message mentions someone at home; the child's reply is unchanged",
+   "old": "CK.inbox.unshift({sev:'IMPORTANT',what:'Child told Captain something felt unsafe (conversation).',cap:'Captain recommended a trusted adult immediately.',child:'Shared with Captain directly.',action:true,reviewed:false});renderInbox();}",
+   "new": "if(!HOUSEHOLD_HARM_RX.test(input)){CK.inbox.unshift({sev:'IMPORTANT',what:'Child told Captain something felt unsafe (conversation).',cap:'Captain recommended a trusted adult immediately.',child:'Shared with Captain directly.',action:true,reviewed:false});renderInbox();}else{diagEvent('S3: no parent-inbox item \\u2014 the message may concern someone at home');}}"
+  },
+  {
+   "id": "C9a",
+   "why": "fictional demonstration parent (greeting)",
+   "old": "Good evening, <founder-first-name>.",
+   "new": "Good evening, Robin."
+  },
+  {
+   "id": "C9b",
+   "why": "fictional demonstration parent (parent chat)",
+   "old": "I'm here for you too, <founder-first-name>.",
+   "new": "I'm here for you too, Robin."
+  },
+  {
+   "id": "C9c",
+   "why": "fictional demonstration parent (scripted demonstration line)",
+   "old": "Exactly the right clues. <founder-first-name> \\u2014",
+   "new": "Exactly the right clues. Robin \\u2014"
+  },
+  {
+   "id": "C9d",
+   "why": "fictional demonstration parent (scripted demonstration line)",
+   "old": "['cap','<founder-first-name>, the rule is yours",
+   "new": "['cap','Robin, the rule is yours"
+  },
+  {
+   "id": "CSP",
+   "why": "the inline script's hash in the page's policy, recomputed",
+   "old": "CRIrcCJXeWR+5PD6P8+yRi86Sx3zOVhWd9wcE2+DwcM=",
+   "new": "guvOe3olfG3OexXN0C5ZxQZFaPe1hRu0xG4p7u2TODM="
+  }
+ ],
+ "hosted": [
+  {
+   "old": "endpoint:'http://localhost:8787'",
+   "new": "endpoint:location.origin"
+  },
+  {
+   "old": "connect-src http://localhost:8787;",
+   "new": "connect-src 'self';"
+  },
+  {
+   "old": "guvOe3olfG3OexXN0C5ZxQZFaPe1hRu0xG4p7u2TODM=",
+   "new": "+phyKOKR+Xrxus7fqHLBv24wbrp3xNYoNzGaBz553Po=",
+   "why": "inline-script hash recomputed"
+  }
+ ],
+ "output_sha256": "be518d0bf7c45953f7344c3ca631542644b32769cf06f5ff8babc4fa71206fbd",
+ "hosted_sha256": "c475c731ca7711cd1d74d3f978ffeca2b855c5bb08c4c1ef98af594cd5e20e0f"
+}

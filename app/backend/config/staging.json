@@ -1,0 +1,9 @@
+{
+ "port": 8788,
+ "env": "staging",
+ "note": "production-like; test identities only; no real-child data unless separately authorized",
+ "allowedOrigins": [
+  "https://cyberkidz-staging.local"
+ ],
+ "familyTimezone": "Europe/Stockholm"
+}
